@@ -42,7 +42,8 @@ next-env.d.ts
 
 # local agent / metadata / docs
 /md/
+AGENTS.md
+CLAUDE.md
+.env.local
 /AGENTS.md
 /CLAUDE.md
-.env.local
-
