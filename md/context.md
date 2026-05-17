@@ -1,0 +1,4 @@
+ for our guild wrath of the lich king 3.3.5a warmane world of warcraft. we utilize https://raid-helper.xyz/
+
+
+but the problem is that when there are multiple raids showed for registration at the same time like rs heroic #1 up to 4. people would register all of their toons/classes that can be played. but the problem with this is that if my rogue got selected in the 1st run. there is still possibility they could put it in the 2nd to 4th run since we reg it from #1 to #4. can we make some kind of hook/program/code to be more efficient with this maybe show number of rogues/classes that you have and if it is selected already it would be unavailable in the next. or whatever approach you think is better 
